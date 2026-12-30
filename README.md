@@ -1,5 +1,7 @@
 # lang-fiz
 
+[![npm version](https://img.shields.io/npm/v/@formulavize/lang-fiz)](https://www.npmjs.com/package/@formulavize/lang-fiz)
+
 This package implements fiz language support for the
 [CodeMirror](https://codemirror.net/6/) code editor.
 
